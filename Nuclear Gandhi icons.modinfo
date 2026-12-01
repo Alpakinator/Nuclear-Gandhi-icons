@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="2c0b8e3b-64c4-4964-ac18-d7e479ed2eab" version="1">
+  <Properties>
+    <Name>Nuclear Gandhi icons</Name>
+    <Teaser>Replaces Gandhi icon with a truthful one.</Teaser>
+    <Description>Simple icon swap mod: only CIVILIZATION_INDIA and LEADER_GANDHI are changed.</Description>
+    <Authors>Alpakinator</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+    <SupportsHotSeat>1</SupportsHotSeat>
+    <SupportsMac>1</SupportsMac>
+  </Properties>
+
+  <Files>
+    <File import="1">Art/IconAtlas/NuclearGandhi32.dds</File>
+    <File import="1">Art/IconAtlas/NuclearGandhi45.dds</File>
+    <File import="1">Art/IconAtlas/NuclearGandhi64.dds</File>
+    <File import="1">Art/IconAtlas/NuclearGandhi80.dds</File>
+    <File import="1">Art/IconAtlas/NuclearGandhi128.dds</File>
+    <File import="1">Art/IconAtlas/NuclearGandhi256.dds</File>
+    <File import="0">Core/NuclearGandhi_IconSwap.sql</File>
+  </Files>
+
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>Core/NuclearGandhi_IconSwap.sql</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+</Mod>
